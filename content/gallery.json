@@ -1,16 +1,16 @@
 {
   "albums": [
     {
-      "title": "Генезис",
-      "date": "Новая сцена Александринского театра, 2025",
-      "description": "Совместный проект Оркестра 1703, хора консорта Gamajun, дирижера Веры Сласной и режиссера Федора Федотова на Новой сцене Александринского театра. Автор идеи концерта Тихон Антонов.\n\nЗдесь объединились современная академическая музыка и визуальный перфоманс. Прозвучали произведения Майкла Наймана, Дэвида Лэнга, Стива Райха, Фредерика Ржевски и ударника Оркестра 1703 и одного из авторов идеи концерта Тихона Антонова.\n\nФотограф — Дмитрий Глебов",
-      "cover": "",
+      "title": "Сцена и закулисье",
+      "date": "",
       "photos": [
-        "/images/uploads/glebov-0006.webp",
-        "/images/uploads/glebov-0007.webp",
-        "/images/uploads/glebov-0008.webp",
-        "/images/uploads/glebov-0009.webp",
-        "/images/uploads/glebov-0010.webp"
+        "/images/gallery/hero.jpg",
+        "/images/gallery/alice.jpg",
+        "/images/gallery/niaga.jpg",
+        "/images/gallery/keys.jpg",
+        "/images/gallery/snow-queen.jpg",
+        "/images/gallery/courtyard.jpg",
+        "/images/gallery/fedorov.jpg"
       ]
     }
   ]

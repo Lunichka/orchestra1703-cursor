@@ -479,7 +479,7 @@ function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 md:grid-cols-[1.2fr_1fr_1fr]">
         <div>
           <Logo light />
-          <p className="mt-6 max-w-xs font-deco text-3xl leading-tight text-mustard">Самый дружелюбный оркестр</p>
+          <p className="mt-6 max-w-xs font-deco text-3xl leading-tight text-mustard">Оркестр с человеческим лицом</p>
         </div>
         <div>
           <h2 className="mb-4 text-xs font-semibold uppercase tracking-[.14em] text-paper/60">Разделы</h2>
@@ -689,12 +689,12 @@ function Hero() {
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 pb-20 pt-10 sm:px-6 lg:grid-cols-[1.08fr_.92fr] lg:gap-10 lg:pb-24 lg:pt-16">
         <div className="relative z-10">
           <span className="sticker">Санкт-Петербург: сезон 2026/27</span>
-          <h1 className="h-display mt-6 text-[clamp(34px,10vw,68px)] lg:text-[clamp(52px,5.4vw,86px)]">
-            <span className="block">Самый</span>
-            <span className="t-stroke block py-1">дружелюбный</span>
-            <span className="block">оркестр</span>
+          <h1 className="h-display mt-6 text-[clamp(28px,9.6vw,64px)] lg:text-[clamp(44px,4.5vw,72px)]">
+            <span className="block">Оркестр с</span>
+            <span className="t-stroke block py-1">человеческим</span>
+            <span className="block">лицом</span>
           </h1>
-          <p className="mt-8 max-w-[30ch] text-lg font-semibold leading-snug sm:text-xl">Микс классической виртуозности, юмора и бескомпромиссной подачи</p>
+          <p className="mt-8 max-w-[30ch] text-lg font-semibold leading-snug sm:text-xl">{nb("Дарим эмоции, вдохновляем и удивляем")}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Btn href="#/afisha" size="lg">
               Афиша и билеты
@@ -729,7 +729,7 @@ function Hero() {
 }
 
 function Marquee() {
-  const words = ['Самый дружелюбный оркестр', ...upcomingConcerts().map((c) => c.title), 'Санкт-Петербург'];
+  const words = ['Оркестр с человеческим лицом', ...upcomingConcerts().map((c) => c.title), 'Санкт-Петербург'];
   const row = (k) => (
     <div className="flex shrink-0 items-center" aria-hidden={k ? 'true' : undefined} key={k}>
       {words.map((w, i) => (
@@ -1440,7 +1440,7 @@ function CookieBar() {
 
 /* ================= приложение ================= */
 
-const TITLES = { home: 'Оркестр 1703 · самый дружелюбный оркестр', afisha: 'Афиша · Оркестр 1703', about: 'Об оркестре · Оркестр 1703', gallery: 'Галерея · Оркестр 1703', contacts: 'Контакты · Оркестр 1703' };
+const TITLES = { home: 'Оркестр 1703 · оркестр с человеческим лицом', afisha: 'Афиша · Оркестр 1703', about: 'Об оркестре · Оркестр 1703', gallery: 'Галерея · Оркестр 1703', contacts: 'Контакты · Оркестр 1703' };
 
 function App() {
   const { page, id } = useRoute();
