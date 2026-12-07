@@ -690,9 +690,10 @@ function Hero() {
         <div className="relative z-10">
           <span className="sticker">Санкт-Петербург: сезон 2026/27</span>
           <h1 className="h-display mt-6 text-[clamp(28px,9.6vw,64px)] lg:text-[clamp(44px,4.5vw,72px)]">
-            <span className="block">Оркестр с</span>
-            <span className="t-stroke block py-1">человеческим</span>
-            <span className="block">лицом</span>
+            <span className="block">Оркестр</span>
+            <span className="block">
+              с&nbsp;<span className="t-stroke">человеческим</span> лицом
+            </span>
           </h1>
           <p className="mt-8 max-w-[30ch] text-lg font-semibold leading-snug sm:text-xl">{nb("Дарим эмоции, вдохновляем и удивляем")}</p>
           <div className="mt-8 flex flex-wrap gap-4">
